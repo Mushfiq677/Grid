@@ -1,0 +1,727 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    background-color: lightgray;
+}
+
+header{
+    height: 90vh;
+    width: 85vw;
+    background-color:rgb(158, 158, 158);
+    margin-top: 22px;
+    margin-left: 75px;
+    border-radius: 22px;
+   background-image: url( https://peakvisor.com/photo/Dagestan-Russian-North-Caucasus.jpg);
+background-blend-mode: multiply;
+    background-repeat: no-repeat;
+    
+}
+
+ #container{
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+      height: 80%;
+      color: white;
+
+ }
+
+#dagestan{
+    height: 15%;
+    background-color:rgb(176, 171, 171);
+  
+    margin-top: 10px;
+    border-radius: 22px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+   
+margin: 22px;
+    h2{
+font-size: xx-large;
+font-style: oblique;
+    }
+
+}
+
+
+
+#book{
+    height: 35px;
+    width: 120px;
+    border-radius: 35px;
+    background-color:lightgrey;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   font-size: small;
+}
+
+h1{
+    height: 50%;
+   display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    font-size: 150px;
+    font-style: oblique;
+    margin-top: 60px;
+
+
+}
+
+ h4{
+    width: 40%;
+   
+   
+   display: flex;
+  margin-left: 300px;
+  
+} 
+main{
+    height: auto;
+    width: 100vw;
+    
+}
+
+#sec1{
+    height: 100vh;
+    width: 90vw;
+    margin-left: 50px;
+    
+}
+#about-us{
+    
+height: 20%;
+display: grid;
+grid-template-columns: 1fr 3fr;
+}
+
+#five{
+    font-size: xx-large;
+    margin-left: 30px;
+}
+
+#pw{
+    margin-left: 70px;
+    font-style: oblique;
+}
+
+#going{
+    height: 100vh;
+    display: flex;
+   
+   
+}
+
+
+#us,#with{
+height: 80%;
+width: 50%;
+
+border-right: 2px solid black;
+
+}
+#with{
+    
+}
+
+#gid{
+    
+    display: flex;
+    
+}
+#gid img{
+height: 140px;
+border-radius: 22px;
+
+
+}
+
+#and{
+   
+    display: flex;
+    
+}
+
+#and img{
+    height: 80%;
+    margin-top: 10px;
+    margin-left: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+#a{
+    margin-left: 100px;
+   
+}
+
+#in{
+    margin-top: 5px;
+}
+
+#safe{
+    margin-top: 50px;
+}
+
+#im2 img{
+margin-left: 22px;
+margin-top: 50px;
+
+
+}
+
+#im3 {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+#im3 img{
+height: 150px;
+border-radius: 10px;
+
+}
+
+#da{
+    
+    margin-top: 50px;
+    margin-left: 2px;
+}
+
+
+
+#sec-2{
+    height: 100vh;
+    width: 90vw;
+     margin-left: 50px;
+}
+
+
+#earth{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: xx-large;
+}
+
+#waterfalls{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: x-large;
+    font-style: oblique;
+}
+
+#moon{
+    height: 80%;
+   
+    display: flex;
+}
+
+.sun{
+    height: 100%;
+    width: 35%;
+   
+ 
+}
+
+#hac{
+    margin-top: 5px;
+    font-style: oblique;
+    margin-left: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.days{
+   color: rgb(72, 68, 68);
+   font-size: smaller;
+   margin-top: 10px;
+}
+
+
+
+#complete{
+    font-size: small;
+    margin-top: 10px;
+    margin-left: 30px;
+}
+
+
+#dessert{
+    font-size: small;
+    margin-left: 30px;
+}
+
+
+
+#read{
+    margin-top: 10px;
+    margin-left: 30px;
+}
+
+#mini{
+    margin-top: 5px;
+    font-style: oblique;
+    margin-left: 30px;
+}
+
+#abb{
+    font-size: small;
+    margin-top: 10px;
+    margin-left: 30px;
+}
+
+#imp{
+    font-size: small;
+    margin-left: 30px;
+}
+
+#rm{
+    margin-top: 10px;
+    margin-left: 30px;
+}
+
+#wk{
+    margin-top: 5px;
+    font-style: oblique;
+    margin-left: 30px;
+}
+
+#those{
+    font-size: small;
+    margin-top: 10px;
+    margin-left: 30px;
+}
+
+#have{
+ font-size: small;
+    margin-left: 30px;
+}
+
+
+#dm{
+ margin-top: 10px;
+    margin-left: 30px;
+}
+
+
+.sun img{
+    height: 55vh;
+    width: 80%;
+    margin-left: 30px;
+    border-radius: 15px;
+    margin-top: 5px;
+}
+
+
+#sec-3{
+    height: 60vh;
+    width: 90vw;
+     margin-left: 50px;
+    
+}
+
+#fa1{
+margin-right: 300px;
+
+}
+
+#fq1{
+
+display: grid;
+grid-template-columns: 1fr 3fr;
+}
+#fq{
+    font-size: small;
+    margin-left: 100px;
+  
+   
+   
+    
+}
+
+#fa{
+    display: flex;
+    justify-content: center;
+     font-size: x-large;
+ 
+
+ 
+    
+}
+
+#tt{
+    display: flex;
+    justify-content: center;
+    font-style: oblique;
+  
+}
+#hii{
+    height: 40vh;
+    display:grid ;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+}
+
+
+.what{
+   
+    margin-top: 60px;
+   margin-left: 50px;
+  
+    background-color:white;
+    width: 400px;
+    height: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 11px;
+    font-size: large;
+    p{
+      margin-left: 22px;
+    font-style:italic ;}
+      i{
+        margin-right: 22px;
+      }
+
+}
+
+#sec-4{
+    height: 160vh;
+    width: 100vw;
+    /* background-color: green; */
+}
+
+#ga{
+    
+    height: 10%;
+}
+#ga1{
+/* background-color: aquamarine; */
+height: 100%;
+
+     display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+grid-template-rows: 1fr 1fr 1fr ;  
+}
+
+
+#spy{
+grid-column: span 2;
+/* background-color:ghostwhite ; */
+
+}
+ #spy-1 img{
+    height: 200px;
+    margin-right: 50px;
+    /* margin-left: 80px; */
+    margin-top: 80px;
+    width: 300px;
+    border-radius: 11px;
+
+} 
+
+ #spy img{
+   
+  border-radius: 11px;
+    margin-left: 10px;
+    margin-top: 50px;
+    width: 700px;
+    height: 250px 
+    
+} 
+
+#sup img{
+    height:210px;
+    /* width: 300px; */
+    border-radius: 11px;
+    margin-top: 15px;
+    margin-left: 10px;
+}
+
+#im img{
+    width: 290px;
+    margin-left: 30px;
+    border-radius: 11px;
+     margin-top: 15px;
+}
+
+
+#cap img{
+    width: 320px;
+    border-radius: 11px;
+     margin-top: 15px;
+}
+
+#mk1 {
+    grid-column: span 2;
+}
+
+#mk1 img{
+
+    
+  border-radius: 11px;
+    margin-left: 10px;
+    margin-top: 10px;
+    margin-bottom: 325px;
+    width: 700px;
+    height: 250px 
+    
+}
+
+#ninja img{
+     height: 200px;
+    margin-right: 50px;
+    /* margin-left: 80px; */
+    margin-top: 40px;
+    width: 300px;
+    border-radius: 11px;
+
+}
+
+#sec-5{
+    height: 140vh;
+    width: 100vw;
+    
+}
+
+#black{
+    height: 10%;
+   
+}
+
+#run{
+    
+display: grid;
+grid-template-columns: 1fr 3fr;
+}
+
+#score{
+     font-size: small;
+    margin-left: 100px;
+}
+
+#paas{
+    margin-right: 400px;
+    margin-left: 100px;
+   
+}
+
+#song{
+    font-style: oblique;
+    margin-left: 70px;
+    font-size: large;
+}
+
+#world{
+    height: 100%;
+
+     display: grid;
+    grid-template-columns: 1fr 1fr  ;
+grid-template-rows: 1fr 1fr  ;
+
+}
+
+.para{
+    display: flex;
+    justify-content: center;
+    height: 200px;
+    width: 400px;
+   background-color: white;
+    border: 2px solid gray;
+    margin-left: 50px;
+    margin-top: 30px;
+    border-radius: 22px;
+}
+
+#long{
+    list-style: none;
+   margin-left: 30px;
+}
+
+
+
+
+
+#molly{
+    font-style: oblique;
+margin-left: 50px;
+display: flex;
+font-size: larger;
+}
+
+#molly img{
+    height: 30px;
+    width: 30px;
+    margin-top: 150px;
+    border-radius: 12px;
+}
+
+#time{
+    margin-top: 120px;
+    font-size: x-small;
+    
+    margin-left: 20px;
+} 
+
+#shine{
+    margin-top: 100px;
+}
+
+#sec-6{
+    height: 90vh;
+    width: 100vw;
+   
+}
+
+#seat{
+    
+display: grid;
+grid-template-columns: 1fr 3fr;
+}
+
+#rice{
+    margin-left: 50px;
+}
+
+
+
+#inthe{
+    margin-left: 70px;
+    font-size: x-large;
+
+}
+
+#luded{
+     font-size: x-large;
+    font-style: oblique; 
+    margin-left: 30px;
+}
+
+#vid{
+     
+display: grid;
+grid-template-columns: 1fr 1fr;
+}
+
+#skill{
+   height: 60vh;
+   width: 40vw;
+   background-color:white;
+   margin-top: 50px;
+   margin-left: 50px;
+   border-radius: 22px;
+   padding: 22px;
+
+    ul{
+    list-style: none;
+   }
+
+   p{
+    margin-top: 70px;
+    font-size: smaller;
+    color: grey;
+   }
+
+}
+
+#race{
+    margin-bottom: 13px;
+color: rgb(103, 101, 101);
+margin-top: 15px;
+
+i{
+    margin-right: 2px;
+}
+
+}
+
+#hash{
+    height: 60vh;
+    width: 40vw;
+    background-color:white;
+    margin-top: 50px;
+    border-radius: 22px;
+}
+
+#hash input{
+    border: 1px solid gray;
+height: 15%;
+margin-top: 20px;
+border-radius: 11px;
+outline: none;
+width: 80%;
+margin: 10px;
+padding: 10px;
+margin-left: 30px;
+    
+}
+
+#dell{
+    
+height: 18%;
+margin-top: 22px;
+}
+
+
+ button{
+width: 90%;
+height: 90%;
+background-color: rgb(43, 42, 42);
+color: rgb(223, 222, 222);
+border-radius: 14px;
+margin-left: 30px;
+}
+
+p{
+    margin-left: 10px;
+}
+
+
+
+footer{
+    background-color:white;
+    height:40vh;
+    border-radius: 22px;
+    margin-right: 50px;
+    margin-left: 50px;
+}
+
+
+#footer-1{
+    display: flex;
+    justify-content: space-evenly;
+    list-style: none;
+    margin-top: 22px;
+}
+footer ul{
+    list-style: none;
+    margin-top: 22px;
+}
+
+#footer-2{
+    display: flex;
+    justify-content: space-between;
+    
+
+}
+
+#li-1{
+    margin-top: 100px;
+    margin-left: 130px;
+}
+
+
+#li-2{
+margin-right: 300px;
+margin-top: 100px;
+
+
+
+}
